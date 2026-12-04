@@ -52,7 +52,6 @@ class ThemeApplyModule extends FileModule {
 					'virtualFilePath' => new FilePath(
 						'modules/ext.themes.apply.js',
 						$this->localBasePath,
-						$this->remoteBasePath
 					),
 					'content' => $script,
 				],
